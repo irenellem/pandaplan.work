@@ -1,0 +1,11 @@
+https://pandaplan.work/apple-touch-icon.png
+https://pandaplan.work/favicon.ico
+https://pandaplan.work/icon-192.png
+https://pandaplan.work/icon-32.png
+https://pandaplan.work/wp-content/uploads/2026/06/panda-favicon-3-150x150.png
+https://pandaplan.work/wp-content/uploads/2026/06/panda-favicon-3-300x300.png
+https://pandaplan.work/wp-includes/blocks/navigation/style.min.css
+https://pandaplan.work/wp-includes/js/comment-reply.min.js
+https://pandaplan.work/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js
+https://pandaplan.work/wp-includes/js/dist/script-modules/interactivity/index.min.js
+https://pandaplan.work/wp-includes/js/wp-emoji-release.min.js
