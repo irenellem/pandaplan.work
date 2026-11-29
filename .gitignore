@@ -3,3 +3,4 @@ raw_refs.txt
 assets.txt
 fetch.log
 asset_fail.log
+wrangler.jsonc
